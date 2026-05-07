@@ -153,4 +153,3 @@ See `examples/` for:
 - `dummy.csh`
 - `draw_2d.csh`
 - `tint_blit.csh`
-- `oil_ignite_strip.csh`
